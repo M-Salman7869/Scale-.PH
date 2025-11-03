@@ -1,0 +1,59 @@
+body {  
+    font-family: Arial, sans-serif;
+    background-color: #ebeaf0;
+h1{
+    background-color: gold;
+
+}
+p.fourteen{
+background-color:rgb(230, 23, 23);
+}
+p.thirteen{
+    background-color:lightyellow;
+}
+p.twelve{
+    background-color:lightgreen;
+
+}
+p.eleven{
+    background-color:lightblue;
+
+}
+p.ten{
+    background-color:plum;
+}
+
+p.nine{
+    background-color:lightgray;
+}
+p.eight{
+    background-color:lightpink;
+
+}       
+p.seven{
+    background-color:lightsalmon;
+
+}
+p.six{
+    background-color:lightcyan;
+
+}
+p.five{
+    background-color:lightsteelblue;
+}
+p.four{
+    background-color:lightgoldenrodyellow;      
+}
+       p.three{
+    background-color:lightcoral;
+ 
+}
+p.two{
+    background-color:lightseagreen
+}
+p.one{
+    background-color:lightgray;
+}
+p.zero{
+    background-color:rgb(37, 37, 157);
+}
